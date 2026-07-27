@@ -25,13 +25,22 @@ A simple command-line Expense Tracker built with Python and SQLite.
 
 ## Project Structure
 
+```text
 expense-tracker/
- main.py            # CLI
- tracker.py         # Business logic
- database.py        # Database operations
- expense.py         # Expense model
- validators.py      # Input validation
- expense.db         # SQLite database
+│
+├── images/
+│   └── demo.png
+├── main.py
+├── tracker.py
+├── database.py
+├── expense.py
+├── validators.py
+├── expense.db
+├── README.md
+├── mistakes.md
+└── .gitignore
+```
+
 ## How to Run
 
 ```bash
